@@ -1,0 +1,48 @@
+// Single language blog schema for Rizku Konsultan
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String?
+  password  String?  // Add password field for authentication
+  role      String   @default("user") // user, admin
+  posts     Post[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Category {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  slug      String   @unique
+  posts     Post[]   // Many-to-many relationship
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Post {
+  id          String    @id @default(cuid())
+  title       String
+  slug        String    @unique
+  excerpt     String?
+  content     String?
+  description String?  // For SEO/meta description
+  thumbnail   String?  // For featured image
+  published   Boolean   @default(false)
+  author      User?     @relation(fields: [authorId], references: [id])
+  authorId    String?
+  categories  Category[] // Many-to-many relationship
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@index([published, createdAt])
+  @@index([slug])
+}

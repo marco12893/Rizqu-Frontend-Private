@@ -1,0 +1,65 @@
+{
+  "title": "Template Next.js - Template Web Modern",
+  "description": "Template Next.js modern untuk membangun situs web yang cepat, mudah diakses, dan ramah SEO",
+  
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "features": "Fitur",
+    "pricing": "Harga",
+    "contact": "Kontak"
+  },
+  
+  "hero": {
+    "title": {
+      "line1": "Bangun aplikasi web",
+      "line2": "modern dengan mudah"
+    },
+    "subtitle": "Template Next.js siap produksi dengan semua fitur penting yang Anda butuhkan untuk memulai.",
+    "cta": {
+      "primary": "Mulai Sekarang",
+      "secondary": "Lihat Demo"
+    }
+  },
+  
+  "features": {
+    "title": "Semua yang Anda butuhkan untuk mendeploy aplikasi",
+    "subtitle": "Template kami hadir dengan semua alat modern dan praktik terbaik untuk membantu Anda membangun aplikasi web yang cepat, mudah diakses, dan indah.",
+    "items": [
+      {
+        "name": "Push to deploy",
+        "description": "Dengan fitur push to deploy, Anda dapat dengan mudah mendeploy aplikasi Anda hanya dengan push ke repositori."
+      },
+      {
+        "name": "Sertifikat SSL",
+        "description": "Dilengkapi dengan sertifikat SSL bawaan untuk keamanan yang lebih baik dan peringkat SEO yang lebih tinggi."
+      },
+      {
+        "name": "Antrian Sederhana",
+        "description": "Kelola tugas dan proses dengan mudah menggunakan sistem antrian yang sederhana namun kuat."
+      },
+      {
+        "name": "Keamanan Tingkat Lanjut",
+        "description": "Fitur keamanan canggih untuk melindungi aplikasi Anda dari berbagai ancaman keamanan."
+      }
+    ]
+  },
+  
+  "cta": {
+    "title": "Siap memulai?",
+    "description": "Mulai bangun proyek Anda berikutnya dengan template siap produksi kami hari ini.",
+    "primary": "Mulai Sekarang",
+    "secondary": "Hubungi Penjualan"
+  },
+  
+  "footer": {
+    "copyright": "© {year} Perusahaan Anda. Seluruh hak cipta dilindungi.",
+    "links": [
+      { "name": "Tentang", "href": "#" },
+      { "name": "Blog", "href": "#" },
+      { "name": "Kontak", "href": "#" },
+      { "name": "Syarat", "href": "#" },
+      { "name": "Privasi", "href": "#" }
+    ]
+  }
+}

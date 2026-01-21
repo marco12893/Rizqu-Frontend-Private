@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+/* Global typography: Inter for body text, Kadwa for headings */
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-kadwa), ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+:root {
+  /* Warna Utama */
+  --color-primary: #6AA84F;
+  --color-primary-light: #f4ffef;
+  --color-primary-dark: #2a510e;
+  /* Warna Sekunder */
+  --color-secondary: #b8ffdb;
+  --color-accent: #99eeae;
+  /* Warna Netral */
+  --color-white: #FFFFFF;
+  --color-gray-50: #F9FAFB;
+  --color-gray-100: #F3F4F6;
+  --color-gray-200: #E5E7EB;
+  --color-gray-800: #1F2937;
+  --color-gray-900: #111827;
+  /* Warna Status */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --color-info: #3B82F6;
+}
+/* Utility Classes */
+@layer components {
+  /* Background Colors */
+  .bg-primary { background-color: var(--color-primary); }
+  .bg-primary-light { background-color: var(--color-primary-light); }
+  .bg-primary-dark { background-color: var(--color-primary-dark); }
+  .bg-secondary { background-color: var(--color-secondary); }
+  .bg-accent { background-color: var(--color-accent); }
+  /* Text Colors */
+  .text-primary { color: var(--color-primary); }
+  .text-secondary { color: var(--color-secondary); }
+  .text-accent { color: var(--color-accent); }
+  /* Border Colors */
+  .border-primary { border-color: var(--color-primary); }
+  .border-secondary { border-color: var(--color-secondary); }
+  /* Hover States */
+  .hover\:bg-primary:hover { background-color: var(--color-primary); }
+  .hover\:text-primary:hover { color: var(--color-primary); }
+  /* Focus States */
+  .focus\:ring-primary:focus {
+    --tw-ring-color: var(--color-primary);
+    --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+    --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+    box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+  }
+}
+/* Responsive root font-size: scales all Tailwind rem-based sizes */
+:root { font-size: 16px; }
+@media (min-width: 640px) { :root { font-size: 16.5px; } }
+@media (min-width: 768px) { :root { font-size: 17px; } }
+@media (min-width: 1024px) { :root { font-size: 17.5px; } }
+@media (min-width: 1280px) { :root { font-size: 18px; } }
+
+/* Optional: subtle tracking for Kadwa headings to improve readability */
+h1, h2 { letter-spacing: -0.01em; }
+h3, h4 { letter-spacing: -0.005em; }
+
+/* Fade-in utilities */
+.fade-in-base {
+  opacity: 0;
+  transform: translateY(12px);
+}
+.fade-in-show {
+  animation: fade-in-up 1000ms ease-out forwards;
+}
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}

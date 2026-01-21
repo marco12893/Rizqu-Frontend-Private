@@ -1,0 +1,65 @@
+{
+  "title": "Home",
+  "description": "Your trusted partner for premium quality grains, meticulously sourced and processed to perfection.",
+  
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "features": "Features",
+    "pricing": "Pricing",
+    "contact": "Contact"
+  },
+  
+  "hero": {
+    "title": {
+      "line1": "Build modern web",
+      "line2": "applications with ease"
+    },
+    "subtitle": "A production-ready Next.js template with all the essential features you need to get started.",
+    "cta": {
+      "primary": "Get started",
+      "secondary": "Live demo"
+    }
+  },
+  
+  "features": {
+    "title": "Everything you need to deploy your app",
+    "subtitle": "Quis tellus eget adipiscing convallis sit sit eget aliquet quis. Suspendisse eget egestas a elementum pulvinar et feugiat blandit at. In mi viverra elit nunc.",
+    "items": [
+      {
+        "name": "Push to deploy",
+        "description": "Commodo nec sagittis tortor mauris sed. Turpis tortor quis scelerisque diam id accumsan nullam tempus. Pulvinar etiam lacus volutpat eu."
+      },
+      {
+        "name": "SSL certificates",
+        "description": "Pellentesque enim a commodo malesuada turpis eleifend risus. Facilisi tristique faucibus etiam elementum in semper in."
+      },
+      {
+        "name": "Simple queues",
+        "description": "Pellentesque sit elit congue ante nec amet. Dolor aenean curabitur viverra suspendisse iaculis eget. Nec mollis placerat ultricies euismod."
+      },
+      {
+        "name": "Advanced security",
+        "description": "Arcu egestas dolor vel iaculis in ipsum mauris. Tincidunt mattis aliquet hac quis. Id hac maecenas ac donec pharetra eget."
+      }
+    ]
+  },
+  
+  "cta": {
+    "title": "Ready to get started?",
+    "description": "Start building your next project with our production-ready template today.",
+    "primary": "Get started",
+    "secondary": "Contact sales"
+  },
+  
+  "footer": {
+    "copyright": "© {year} Your Company. All rights reserved.",
+    "links": [
+      { "name": "About", "href": "#" },
+      { "name": "Blog", "href": "#" },
+      { "name": "Contact", "href": "#" },
+      { "name": "Terms", "href": "#" },
+      { "name": "Privacy", "href": "#" }
+    ]
+  }
+}
